@@ -1,1 +1,1 @@
-Welcome to the StreamDock.Plugin wiki!
+플러그인을 개발할 때 알아야할 정보 모음
